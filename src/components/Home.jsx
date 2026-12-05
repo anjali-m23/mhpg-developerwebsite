@@ -92,7 +92,7 @@ function Home() {
 
               <img
                 className="w-full h-[350px] md:h-[520px] object-cover transition duration-700 group-hover:scale-105"
-           
+
                 src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmNLXiQ_mGAAy2dCZPy-ddhpDeeVvlMhZLEJ5l_q8KbDujLpNpTCRjMElZ&s=10" alt="college pic"
               />
 
@@ -147,21 +147,29 @@ function Home() {
               Learn Today, Lead Tomorrow!
             </p>
 
-   
+
 
             <div className="flex flex-wrap gap-3 mt-3">
 
               <button
+
                 type="button"
                 onClick={() => window.location.href = '/CoursesAdmission'}
                 className="flex items-center gap-2 bg-blue-800 hover:bg-blue-950 text-white px-6 py-3 rounded-lg font-semibold shadow-lg transition duration-300"
               >
                 Explore More
                 <ArrowRight size={20} />
-              </button>
+              </button> 
+
+
+
+
+
+
+
 
               <button
-              
+
                 type="button"
                 onClick={() => window.location.href = '/AboutUs'}
                 className="flex items-center gap-2 border-2 border-blue-800 text-blue-800 hover:bg-blue-800 hover:text-white px-6 py-3 rounded-lg font-semibold transition duration-300"
@@ -182,7 +190,7 @@ function Home() {
       <section className="w-full bg-white py-16 px-4 md:px-8">
 
         <div className="max-w-7xl mx-auto">
-{/* 
+          {/* 
           Heading
 
           <div className="text-center mb-12">
@@ -204,86 +212,86 @@ function Home() {
 
           </div> */}
 
-    
 
 
 
 
 
-<section className="w-full bg-slate-50 py-10 px-2 md:px-8">
-  <div className="max-w-7xl mx-auto">
 
-    <div className="text-center mb-12">
-      <span className="text-blue-700 font-semibold uppercase tracking-wider text-sm">
-        Our Educational Approach
-      </span>
+          <section className="w-full bg-slate-50 py-10 px-2 md:px-8">
+            <div className="max-w-7xl mx-auto">
 
-      <h2 className="text-3xl md:text-4xl font-extrabold text-blue-950 mt-3">
-        Shaping Knowledge, Inspiring Excellence
-      </h2>
+              <div className="text-center mb-12">
+                <span className="text-blue-700 font-semibold uppercase tracking-wider text-sm">
+                  Our Educational Approach
+                </span>
 
-      <div className="w-20 h-1.5 bg-yellow-500 rounded-full mx-auto mt-4"></div>
+                <h2 className="text-3xl md:text-4xl font-extrabold text-blue-950 mt-3">
+                  Shaping Knowledge, Inspiring Excellence
+                </h2>
 
-      <p className="text-gray-600 mt-5 max-w-2xl mx-auto leading-7">
-        We believe that education is not just about learning,
-        but also about developing knowledge, values and skills
-        for a successful future.
-      </p>
-    </div>
+                <div className="w-20 h-1.5 bg-yellow-500 rounded-full mx-auto mt-4"></div>
 
-    <div className="max-w-4xl mx-auto">
+                <p className="text-gray-600 mt-5 max-w-2xl mx-auto leading-7">
+                  We believe that education is not just about learning,
+                  but also about developing knowledge, values and skills
+                  for a successful future.
+                </p>
+              </div>
 
-      {[
-        {
-          no: "01",
-          title: "Academic Excellence",
-          desc: "Providing quality education and building a strong academic foundation."
-        },
-        {
-          no: "02",
-          title: "Knowledge & Learning",
-          desc: "Encouraging students to explore new ideas and develop their abilities."
-        },
-        {
-          no: "03",
-          title: "Student Development",
-          desc: "Promoting confidence, discipline, creativity and leadership."
-        },
-        {
-          no: "04",
-          title: "Bright Future",
-          desc: "Preparing students to face future challenges and achieve success."
-        }
-      ].map((item, index) => (
-        <div
-          key={index}
-          className="flex items-start gap-5 py-6 border-b border-gray-200 last:border-0"
-        >
-          <span className="text-3xl md:text-4xl font-extrabold text-blue-200">
-            {item.no}
-          </span>
+              <div className="max-w-4xl mx-auto">
 
-          <div>
-            <h3 className="text-xl font-bold text-blue-950 mb-2">
-              {item.title}
-            </h3>
+                {[
+                  {
+                    no: "01",
+                    title: "Academic Excellence",
+                    desc: "Providing quality education and building a strong academic foundation."
+                  },
+                  {
+                    no: "02",
+                    title: "Knowledge & Learning",
+                    desc: "Encouraging students to explore new ideas and develop their abilities."
+                  },
+                  {
+                    no: "03",
+                    title: "Student Development",
+                    desc: "Promoting confidence, discipline, creativity and leadership."
+                  },
+                  {
+                    no: "04",
+                    title: "Bright Future",
+                    desc: "Preparing students to face future challenges and achieve success."
+                  }
+                ].map((item, index) => (
+                  <div
+                    key={index}
+                    className="flex items-start gap-5 py-6 border-b border-gray-200 last:border-0"
+                  >
+                    <span className="text-3xl md:text-4xl font-extrabold text-blue-200">
+                      {item.no}
+                    </span>
 
-            <p className="text-gray-600 leading-7">
-              {item.desc}
-            </p>
-          </div>
+                    <div>
+                      <h3 className="text-xl font-bold text-blue-950 mb-2">
+                        {item.title}
+                      </h3>
+
+                      <p className="text-gray-600 leading-7">
+                        {item.desc}
+                      </p>
+                    </div>
+                  </div>
+                ))}
+
+              </div>
+            </div>
+          </section>
+
+
+
         </div>
-      ))}
 
-    </div>
-  </div>
-</section>
 
-   
-
-</div>
-
-        
 
       </section>
 
