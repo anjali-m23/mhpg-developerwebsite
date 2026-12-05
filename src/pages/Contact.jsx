@@ -56,7 +56,7 @@ export default function Contact() {
 
     return (
         <section
-            id="contact"
+            id="Contact"
             className="py-16 md:py-24 bg-gradient-to-br from-amber-50/40 via-white to-blue-50/50 text-slate-800 border-t border-slate-200/70"
         >
             <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
