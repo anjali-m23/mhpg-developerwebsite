@@ -8,6 +8,7 @@ import {
   CalendarDays,
   ArrowRight
 } from 'lucide-react'
+import { Link } from 'react-router'
 
 // Counter Component
 function Counter({ end, suffix = '+' }) {
@@ -151,7 +152,7 @@ function Home() {
 
             <div className="flex flex-wrap gap-3 mt-3">
 
-              <button
+              {/* <button
 
                 type="button"
                 onClick={() => window.location.href = '/CoursesAdmission'}
@@ -159,7 +160,17 @@ function Home() {
               >
                 Explore More
                 <ArrowRight size={20} />
-              </button> 
+              </button>  */}
+
+              <Link
+
+                type="button"
+                onClick={() => window.location.href = '/CoursesAdmission'}
+                className="flex items-center gap-2 bg-blue-800 hover:bg-blue-950 text-white px-6 py-3 rounded-lg font-semibold shadow-lg transition duration-300"
+              >
+                Explore More
+                <ArrowRight size={20} />
+              </Link>
 
 
 
@@ -167,8 +178,7 @@ function Home() {
 
 
 
-
-              <button
+              {/* <button
 
                 type="button"
                 onClick={() => window.location.href = '/AboutUs'}
@@ -176,7 +186,22 @@ function Home() {
               >
                 <BookOpen size={20} />
                 About Us
-              </button>
+              </button> */}
+
+
+              <Link
+
+                type="button"
+                onClick={() => window.location.href = '/AboutUs'}
+                className="flex items-center gap-2 border-2 border-blue-800 text-blue-800 hover:bg-blue-800 hover:text-white px-6 py-3 rounded-lg font-semibold transition duration-300"
+              >
+                <BookOpen size={20} />
+                About Us
+              </Link>
+
+
+
+
 
             </div>
 
@@ -190,34 +215,6 @@ function Home() {
       <section className="w-full bg-white py-16 px-4 md:px-8">
 
         <div className="max-w-7xl mx-auto">
-          {/* 
-          Heading
-
-          <div className="text-center mb-12">
-
-            <span className="text-blue-700 font-semibold uppercase tracking-wider text-sm">
-              Our Achievements
-            </span>
-
-            <h2 className="text-3xl md:text-4xl font-extrabold text-blue-950 mt-3">
-              College At A Glance
-            </h2>
-
-            <div className="w-20 h-1.5 bg-yellow-500 rounded-full mx-auto mt-4"></div>
-
-            <p className="text-gray-600 mt-4 max-w-2xl mx-auto">
-              Discover our journey of excellence, education and
-              achievements through these numbers.
-            </p>
-
-          </div> */}
-
-
-
-
-
-
-
           <section className="w-full bg-slate-50 py-10 px-2 md:px-8">
             <div className="max-w-7xl mx-auto">
 

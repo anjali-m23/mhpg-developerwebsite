@@ -62,25 +62,25 @@ function Footer() {
               </li>
 
               <li>
-                <Link to="/about" className="hover:text-blue-700 transition">
+                <Link to="/AboutUs" className="hover:text-blue-700 transition">
                   About Us
                 </Link>
               </li>
 
               <li>
-                <Link to="/admission" className="hover:text-blue-700 transition">
+                <Link to="/CoursesAdmission" className="hover:text-blue-700 transition">
                   Courses Admission
                 </Link>
               </li>
 
               <li>
-                <Link to="/student" className="hover:text-blue-700 transition">
+                <Link to="/StudentPanel" className="hover:text-blue-700 transition">
                   Student Panel
                 </Link>
               </li>
 
               <li>
-                <Link to="/contact" className="hover:text-blue-700 transition">
+                <Link to="/Contact" className="hover:text-blue-700 transition">
                   Contact Us
                 </Link>
               </li>
