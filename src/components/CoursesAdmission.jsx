@@ -258,14 +258,34 @@ export default function CoursesAdmission() {
             </ul>
 
             <div className="pt-4 border-t border-slate-200/80 space-y-2.5">
-              <Link
+              {/* <Link
                 to="/Contact"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full inline-flex items-center justify-center px-5 py-3 rounded-xl bg-gradient-to-r from-blue-700 to-indigo-700 hover:from-blue-800 hover:to-indigo-800 text-white font-semibold text-xs sm:text-sm shadow-sm transition"
+                className="w-full inline-flex items-center
+                 justify-center px-5 py-3 rounded-xl bg-gradient-to-r
+                  from-blue-700 to-indigo-700 hover:from-blue-800
+                   hover:to-indigo-800 text-white font-semibold
+                    text-xs sm:text-sm shadow-sm transition"
               >
               Click here to learn more
-              </Link>
+              </Link> */}
+
+  <div>
+
+                <Link to="/Contact" 
+                 className="w-full inline-flex items-center
+                 justify-center px-5 py-3 rounded-xl bg-gradient-to-r
+                  from-blue-700 to-indigo-700 hover:from-blue-800
+                   hover:to-indigo-800 text-white font-semibold
+                    text-xs sm:text-sm shadow-sm transition" >
+                
+                  {/* <ArrowRight size={20} /> */}
+                  Click here to learn More
+                </Link>
+              </div>
+
+
               <p className="text-[11px] text-center text-slate-500">
                 Helpdesk: +91 5452-268500 (10:00 AM – 4:00 PM)
               </p>

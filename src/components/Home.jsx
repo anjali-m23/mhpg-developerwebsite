@@ -167,7 +167,7 @@ function Home() {
 
               <div>
 
-                <Link to="/CoursesAdmission" className="flex items-center 
+                <Link to="/AboutUs" className="flex items-center 
                  gap-2 border text-blue-800
                    
                    px-6 py-3 rounded-lg font-semibold
