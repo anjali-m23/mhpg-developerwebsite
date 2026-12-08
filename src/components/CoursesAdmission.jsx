@@ -1,4 +1,6 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
+
 
 export default function CoursesAdmission() {
   const [selectedCategory, setSelectedCategory] = useState('All');
@@ -6,6 +8,8 @@ export default function CoursesAdmission() {
   const categories = ['All', 'Undergraduate (UG)', 'Postgraduate (PG)', 'Professional & Education'];
 
   const courses = [
+
+
     {
       name: 'Bachelor of Arts (B.A.)',
       category: 'Undergraduate (UG)',
@@ -193,12 +197,12 @@ export default function CoursesAdmission() {
                 <strong className="text-slate-700">Subjects:</strong> {course.subjects}
               </p>
 
-              <a
-                href="#contact"
+              <Link
+                to="/Contact"
                 className="inline-flex items-center gap-1 text-xs font-bold text-blue-700 hover:text-blue-900 underline underline-offset-4"
               >
                 Apply / Enquire Now →
-              </a>
+              </Link>
             </div>
           ))}
         </div>
@@ -254,14 +258,14 @@ export default function CoursesAdmission() {
             </ul>
 
             <div className="pt-4 border-t border-slate-200/80 space-y-2.5">
-              <a
-                href="http://admission.mhpgcollege.com/Home/Index"
+              <Link
+                to="/Contact"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full inline-flex items-center justify-center px-5 py-3 rounded-xl bg-gradient-to-r from-blue-700 to-indigo-700 hover:from-blue-800 hover:to-indigo-800 text-white font-semibold text-xs sm:text-sm shadow-sm transition"
               >
-                Open Official Admission Portal ↗
-              </a>
+              Click here to learn more
+              </Link>
               <p className="text-[11px] text-center text-slate-500">
                 Helpdesk: +91 5452-268500 (10:00 AM – 4:00 PM)
               </p>
@@ -273,4 +277,8 @@ export default function CoursesAdmission() {
       </div>
     </section>
   );
-}
+ }
+
+
+
+

@@ -152,53 +152,30 @@ function Home() {
 
             <div className="flex flex-wrap gap-3 mt-3">
 
-              <button
+              <div>
 
-                type="button"
-                onClick={() => window.location.href = '/CoursesAdmission'}
-                className="flex items-center gap-2 bg-blue-800 hover:bg-blue-950 text-white px-6 py-3 rounded-lg font-semibold shadow-lg transition duration-300"
-              >
-                Explore More
-                <ArrowRight size={20} />
-              </button> 
-
-               {/* <button
-
-                type="button"
-                onClick={() => window.location.href = '/AboutUs'}
-                className="flex items-center gap-2 border-2 border-blue-800 text-blue-800 hover:bg-blue-800 hover:text-white px-6 py-3 rounded-lg font-semibold transition duration-300"
-              >
-                <BookOpen size={20} />
-                About Us
-              </button>  */}
-
-              <li>
-                <Link to="/CoursesAdmission" className="flex items-center gap-2 border-blue-800 text-blue-800 hover:bg-blue-800 hover:text-white px-6 py-3 rounded-lg font-semibold transition duration-300 ">
-                <BookOpen size={20} />
-                About us
+                <Link to="/CoursesAdmission" className="flex items-center gap-2 border-blue-800
+               bg-blue-800
+                hover:bg-blue-700
+                text-white px-6 py-3 rounded-lg font-semibold transition duration-300 ">
+                  <ArrowRight size={20} />
+                  Explore more
                 </Link>
-              </li>
-
-
-              {/* <button
-                type="button"
-                onClick={() => navigate('/CoursesAdmission')}
-                className="flex items-center gap-2 bg-blue-800 hover:bg-blue-950 text-white px-6 py-3 rounded-lg font-semibold shadow-lg transition duration-300"
-              >
-                Explore More
-              </button>
-
-              <button
-                type="button"
-                onClick={() => navigate('/AboutUs')}
-                className="flex items-center gap-2 border-2 border-blue-800 text-blue-800 hover:bg-blue-800 hover:text-white px-6 py-3 rounded-lg font-semibold transition duration-300"
-              ></button> */}
+              </div>
 
 
 
+              <div>
 
-
-
+                <Link to="/CoursesAdmission" className="flex items-center 
+                 gap-2 border text-blue-800
+                   
+                   px-6 py-3 rounded-lg font-semibold
+                    transition duration-300 ">
+                  <BookOpen size={20} />
+                  About us
+                </Link>
+              </div>
 
 
 

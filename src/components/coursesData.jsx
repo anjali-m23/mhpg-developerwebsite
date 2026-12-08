@@ -22,3 +22,6 @@ function courseCard() {
 }
 
 export default courseCard
+
+
+

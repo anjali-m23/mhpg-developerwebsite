@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 
 const AboutUs = () => {
   // import React from 'react';
@@ -101,22 +102,22 @@ const AboutUs = () => {
             </p>
 
             <div className="pt-3 flex flex-wrap items-center gap-3">
-              <a
-                href="#courses"
+              <Link
+                to="/StudentPanel"
                 className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-gradient-to-r from-blue-700 to-indigo-700 hover:from-blue-800 hover:to-indigo-800 text-white font-semibold text-sm shadow-sm transition duration-200"
               >
                 Explore Courses →
-              </a>
-              <a
-                href="#contact"
+              </Link>
+              <Link
+                to="/Contact"
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-amber-100/80 hover:bg-amber-200/80 text-amber-900 font-semibold text-sm transition duration-200"
               >
                 Admission Enquiry
-              </a>
+              </Link>
             </div>
           </div>
 
-          {/* Right: Key Facts with Multi-Color Dots */}
+        
           <div className="lg:col-span-5 lg:border-l border-slate-200 lg:pl-8 space-y-4">
             {details.map((item, index) => (
               <div
@@ -138,7 +139,6 @@ const AboutUs = () => {
 
         </div>
 
-        {/* Bottom Soft-Pastel Colorful Stats Row */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-10">
           {stats.map((stat, index) => (
             <div
@@ -157,13 +157,7 @@ const AboutUs = () => {
 
           ))}
 
-          {/* <div>
-            <img
-              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmNLXiQ_mGAAy2dCZPy-ddhpDeeVvlMhZLEJ5l_q8KbDujLpNpTCRjMElZ&s=10"
-              alt="Mohammad Hasan PG College"
-              className="w-full h-[320px] object-cover rounded-lg shadow-md"
-            />
-          </div> */}
+       
 
         </div>
 
@@ -179,7 +173,7 @@ const AboutUs = () => {
 
 
 
-// export default AboutSection;
+
 
 
 export default AboutUs;
