@@ -1,7 +1,7 @@
 
 import React, { useState } from 'react'
 import { Menu, X } from 'lucide-react'
-import { Link } from 'react-router'
+import { Link } from 'react-router-dom'
 
 function Navbar() {
   const [isMobile, setIsMobile] = useState(false)

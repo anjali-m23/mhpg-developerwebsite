@@ -162,7 +162,7 @@ function Home() {
                 <ArrowRight size={20} />
               </button> 
 
-               <button
+               {/* <button
 
                 type="button"
                 onClick={() => window.location.href = '/AboutUs'}
@@ -170,8 +170,14 @@ function Home() {
               >
                 <BookOpen size={20} />
                 About Us
-              </button> 
+              </button>  */}
 
+              <li>
+                <Link to="/CoursesAdmission" className="flex items-center gap-2 border-blue-800 text-blue-800 hover:bg-blue-800 hover:text-white px-6 py-3 rounded-lg font-semibold transition duration-300 ">
+                <BookOpen size={20} />
+                About us
+                </Link>
+              </li>
 
 
               {/* <button
