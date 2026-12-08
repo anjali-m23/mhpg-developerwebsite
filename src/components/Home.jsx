@@ -8,7 +8,7 @@ import {
   CalendarDays,
   ArrowRight
 } from 'lucide-react'
-import { Link } from 'react-router'
+import { Link } from 'react-router-dom'
 
 // Counter Component
 function Counter({ end, suffix = '+' }) {
@@ -152,7 +152,7 @@ function Home() {
 
             <div className="flex flex-wrap gap-3 mt-3">
 
-              {/* <button
+              <button
 
                 type="button"
                 onClick={() => window.location.href = '/CoursesAdmission'}
@@ -160,44 +160,37 @@ function Home() {
               >
                 Explore More
                 <ArrowRight size={20} />
-              </button>  */}
+              </button> 
 
-              <Link
+               <button
 
                 type="button"
-                onClick={() => window.location.href = '/CoursesAdmission'}
-                className="flex items-center gap-2 bg-blue-800 hover:bg-blue-950 text-white px-6 py-3 rounded-lg font-semibold shadow-lg transition duration-300"
+                onClick={() => window.location.href = '/AboutUs'}
+                className="flex items-center gap-2 border-2 border-blue-800 text-blue-800 hover:bg-blue-800 hover:text-white px-6 py-3 rounded-lg font-semibold transition duration-300"
               >
-                Explore More
-                <ArrowRight size={20} />
-              </Link>
-
-
-
-
+                <BookOpen size={20} />
+                About Us
+              </button> 
 
 
 
               {/* <button
-
                 type="button"
-                onClick={() => window.location.href = '/AboutUs'}
-                className="flex items-center gap-2 border-2 border-blue-800 text-blue-800 hover:bg-blue-800 hover:text-white px-6 py-3 rounded-lg font-semibold transition duration-300"
+                onClick={() => navigate('/CoursesAdmission')}
+                className="flex items-center gap-2 bg-blue-800 hover:bg-blue-950 text-white px-6 py-3 rounded-lg font-semibold shadow-lg transition duration-300"
               >
-                <BookOpen size={20} />
-                About Us
-              </button> */}
+                Explore More
+              </button>
 
-
-              <Link
-
+              <button
                 type="button"
-                onClick={() => window.location.href = '/AboutUs'}
+                onClick={() => navigate('/AboutUs')}
                 className="flex items-center gap-2 border-2 border-blue-800 text-blue-800 hover:bg-blue-800 hover:text-white px-6 py-3 rounded-lg font-semibold transition duration-300"
-              >
-                <BookOpen size={20} />
-                About Us
-              </Link>
+              ></button> */}
+
+
+
+
 
 
 
